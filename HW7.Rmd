@@ -43,7 +43,7 @@ head(pokemon)
 Recode the variable `Legendary`, taking a value of 0 if a pokemon is not legendary and a value of 1 if it is. Save the resulting data as `my_pokemon`.
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -54,7 +54,7 @@ Visualize the linear relationship between `Attack` and `HP` (hit points) for eac
 Do `Attack` and `HP` seem to predict Legendary status? Comment with what you see in the visualization.
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -67,7 +67,7 @@ Do `Attack` and `HP` seem to predict Legendary status? Comment with what you see
 Let's predict `Legendary` status using a linear regression model with `Attack` and `HP` in `my_pokemon`. Fit this model, call it `pokemon_lin`, and write its equation.
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -80,14 +80,14 @@ Let's predict `Legendary` status using a linear regression model with `Attack` a
 Choose a pokemon whose name starts with the same letter as yours. Take a look at its stats and, using the equation of your model from the previous question, predict the legendary status of this pokemon, "by hand" (multiplying the predictors with the estimated coefficients):
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
 Check your answer by using `predict()` with the argument `newdata =`:
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -102,7 +102,7 @@ Was your pokemon predicted to be legendary (i.e. is the prediction close to 0 or
 We can measure how far off our predictions are from reality with residuals. Use `resid()` to find the residuals of each pokemon in the dataset then find the sum of all residuals. What is the sum of all the residuals. Why does it make sense? 
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -115,7 +115,7 @@ We can measure how far off our predictions are from reality with residuals. Use 
 A logistic regression would be more appropriate to predict `Legendary` status since it can only take two values. Fit this new model with `Attack` and `HP`, call it `pokemon_log`, and write its equation. *Hint: the logit form is given by the R output.*
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -130,7 +130,7 @@ According to this new model, is the pokemon you chose in question 3 predicted to
 *Hint: you can use predict() with the arguments `newdata =` and `type = "response"`.*
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
@@ -145,7 +145,7 @@ Let's compare the performance of these two models using ROC curves. On the same 
 *Hint: You will need to make predictions from both the `pokemon_lin` model object and the `pokemon_log` model object. For the `pokemon_log` model, make sure to make predictions using `type = "response"`.*
 
 ```{r}
-# your code goes below (make sure to edit comment)
+# your code goes below (make sure to edit this comment)
  
 ```
 
